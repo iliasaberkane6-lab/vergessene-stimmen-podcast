@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Vergessene Stimmen</title>
+    <description>Historische Briefe und Tagebücher – nacherzählt. Ein Podcast über vergessene Stimmen der deutschen Geschichte.</description>
+    <link>https://open.spotify.com/show/vergessene-stimmen</link>
+    <language>de</language>
+    <copyright>2026 Vergessene Stimmen / @rankofempires</copyright>
+    <lastBuildDate>Mon, 06 Jul 2026 16:06:36 +0000</lastBuildDate>
+    <pubDate>Mon, 06 Jul 2026 16:06:36 +0000</pubDate>
+    <itunes:author>Vergessene Stimmen</itunes:author>
+    <itunes:summary>Historische Briefe und Tagebücher – nacherzählt. Ein Podcast über vergessene Stimmen der deutschen Geschichte.</itunes:summary>
+    <itunes:image href="https://iliasaberkane6-lab.github.io/vergessene-stimmen-podcast/cover_vs_1400x1400.png"/>
+    <itunes:explicit>no</itunes:explicit>
+    <itunes:category text="History"/>
+    <itunes:category text="Society &amp; Culture"/>
+    <atom:link href="https://iliasaberkane6-lab.github.io/vergessene-stimmen-podcast/rss.xml" rel="self" type="application/rss+xml"/>
+    
+    <item>
+      <title>Die Kassiber der Geschwister Scholl</title>
+      <description>In dieser Episode:&lt;br/&gt;- Die Kassiber der Geschwister Scholl&lt;br/&gt;&lt;br/&gt;Quelle: Historische Archivdokumente&lt;br/&gt;&lt;br/&gt;Diese Episode wurde mit KI-Unterstützung produziert (Text-to-Speech: gTTS).</description>
+      <link>https://open.spotify.com/show/vergessene-stimmen</link>
+      <guid isPermaLink="false">bb58b0f0994e3db5be7b34d3507db0b1</guid>
+      <pubDate>Mon, 06 Jul 2026 16:06:36 +0000</pubDate>
+      <enclosure url="https://iliasaberkane6-lab.github.io/vergessene-stimmen-podcast/audio/episode_02_final.mp3" length="931392" type="audio/mpeg"/>
+      <itunes:duration>1:56</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:author>Vergessene Stimmen</itunes:author>
+      <itunes:summary>Heimlich geschrieben, aus dem Gefängnis geschmuggelt: die letzten Nachrichten von Hans und Sophie Scholl an ihre Familie.</itunes:summary>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:image href="https://iliasaberkane6-lab.github.io/vergessene-stimmen-podcast/cover_vs_1400x1400.png"/>
+    </item>
+    <item>
+      <title>Ein Brief an die Geliebte — Heinrich von Kleists letzte Worte</title>
+      <description>In dieser Episode:&lt;br/&gt;- Ein Brief an die Geliebte — Heinrich von Kleists letzte Worte&lt;br/&gt;&lt;br/&gt;Quelle: Historische Archivdokumente&lt;br/&gt;&lt;br/&gt;Diese Episode wurde mit KI-Unterstützung produziert (Text-to-Speech: gTTS).</description>
+      <link>https://open.spotify.com/show/vergessene-stimmen</link>
+      <guid isPermaLink="false">e022c091e4c9672df1b39f007d829e5d</guid>
+      <pubDate>Mon, 06 Jul 2026 16:06:36 +0000</pubDate>
+      <enclosure url="https://iliasaberkane6-lab.github.io/vergessene-stimmen-podcast/audio/episode_01_final.mp3" length="969792" type="audio/mpeg"/>
+      <itunes:duration>2:01</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:author>Vergessene Stimmen</itunes:author>
+      <itunes:summary>Heinrich von Kleist schrieb 1811 einen Abschiedsbrief an seine Cousine, bevor er gemeinsam mit Henriette Vogel in den Freitod ging. Einer der bewegendsten Liebesbriefe der deutschen Literatur.</itunes:summary>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:image href="https://iliasaberkane6-lab.github.io/vergessene-stimmen-podcast/cover_vs_1400x1400.png"/>
+    </item>
+  </channel>
+</rss>
